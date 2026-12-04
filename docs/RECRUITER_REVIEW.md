@@ -2,17 +2,13 @@
 
 ## Fast path
 
-Download and extract the [0.4.1 offline reviewer demo](https://github.com/Jnapier2/data-contract-monitor/releases/tag/v0.4.1-reviewer-demo), then open `index.html`. Compare the two sample datasets and follow the links to the captured reports.
+Download the [0.4.1 offline reviewer ZIP](https://github.com/Jnapier2/data-contract-monitor/releases/download/v0.4.1-reviewer-demo/Data_Contract_Monitor_0.4.1_Reviewer_Demo_docs.1.zip), extract it, and open `index.html`. Compare the passing and failing results on fictional orders. In the failing report, look for key errors, freshness issues, and a separate privacy warning. [Release notes and checksum](https://github.com/Jnapier2/data-contract-monitor/releases/tag/v0.4.1-reviewer-demo)
 
-## Run the local edition
+## Historical v0.3.4 evidence
 
-Check the [SQLite runtime guidance](../README.md#inspect-validation-evidence) before launching the v0.3.4 application.
+The v0.3.4 application and its dependency locks are retained for historical inspection. See the [README's advisories and SQLite guidance](../README.md#inspect-validation-evidence). Start with the offline report above.
 
-1. Download the [v0.3.4 application ZIP](https://github.com/Jnapier2/data-contract-monitor/releases/tag/v0.3.4), use **Extract All**, and open the complete extracted folder; do not launch from the compressed-folder preview.
-2. Double-click `START_DATA_CONTRACT_MONITOR.bat` on Windows, or run `./tools/start.sh` on Linux/macOS.
-3. Run the passing and failing demos.
-4. Open the [sample report screenshot](assets/sample-report.png) when a live launch is not convenient.
-5. Read the [qualification scope](../VERIFICATION_REPORT.md), [dated package receipt](https://github.com/Jnapier2/data-contract-monitor/releases/download/v0.3.4/Data_Contract_Monitor_v0.3.4_Verification_Receipt.json), and [successful build run for the v0.3.4 tag commit](https://github.com/Jnapier2/data-contract-monitor/actions/runs/33491012915) as separate evidence. The package receipt records identity and static Windows checks; it does not establish native Windows execution.
+The historical [qualification report](../VERIFICATION_REPORT.md), [dated package receipt](https://github.com/Jnapier2/data-contract-monitor/releases/download/v0.3.4/Data_Contract_Monitor_v0.3.4_Verification_Receipt.json), and [successful tag build](https://github.com/Jnapier2/data-contract-monitor/actions/runs/33491012915) record separate checks. The receipt covers package identity and static Windows checks. Native Windows acceptance is tracked separately.
 
 ## What to evaluate
 
@@ -29,6 +25,6 @@ Check the [SQLite runtime guidance](../README.md#inspect-validation-evidence) be
 | Tests, qualification scope, and dated receipts | Inspectable checks and transparent limits |
 | Manifest and diagnostics | Defensive release engineering |
 
-## Safe evaluation
+## Inspect the examples and checks
 
-The bundled demos use generated data and need no private credentials. The first launch can install locked binary-wheel dependencies from the configured package index. Persistent status and bootstrap logs remain in the extracted project folder if setup fails. Reviewers who prefer inspection without installation can explore the [sample report screenshot](assets/sample-report.png), [example contracts and data](../examples/), [tests](../tests/), and [dated package receipt](https://github.com/Jnapier2/data-contract-monitor/releases/download/v0.3.4/Data_Contract_Monitor_v0.3.4_Verification_Receipt.json).
+The offline reports use fictional records. For source-level review, open the [sample report screenshot](assets/sample-report.png), [example contracts and data](../examples/), and [validation tests](../tests/).
