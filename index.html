@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Data Contract Monitor | Interactive Reviewer Edition</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Data Contract Monitor</h1>
+      <p class="lede">Check whether a set of fictional orders is ready to share. See which rows need attention and which contract rule they triggered.</p>
+      <p class="notice">Interactive Reviewer Edition 1.0.0. Uses bundled synthetic orders and runs offline.</p>
+    </header>
+    <section aria-labelledby="try-heading">
+      <h2 id="try-heading">Run a contract check</h2>
+      <div class="controls">
+        <label for="scenario">Order scenario
+          <select id="scenario">
+            <option value="clean">Clean orders</option>
+            <option value="key-errors">Missing and duplicate order IDs</option>
+            <option value="stale-order">Order outside the freshness window</option>
+            <option value="privacy-warning">Unexpected contact field</option>
+          </select>
+        </label>
+        <button id="run-check" type="button">Run checks</button>
+        <button id="export-report" type="button" disabled>Download JSON report</button>
+      </div>
+      <p id="summary" class="summary" role="status" aria-live="polite">Choose a scenario, then run checks.</p>
+      <p id="download-status" role="status" aria-live="polite"></p>
+      <noscript><p>This demonstration needs JavaScript to evaluate the bundled orders.</p></noscript>
+    </section>
+    <div class="columns">
+      <section aria-labelledby="findings-heading">
+        <h2 id="findings-heading">Findings</h2>
+        <ul id="findings">
+          <li>Run checks to see the results here.</li>
+        </ul>
+      </section>
+      <section aria-labelledby="input-heading">
+        <h2 id="input-heading">Synthetic orders</h2>
+        <div class="table-wrap" tabindex="0" role="group" aria-labelledby="input-heading">
+          <table>
+            <caption>Row numbers match the findings and exported report.</caption>
+            <thead>
+              <tr id="sample-columns">
+                <th scope="col">Row</th>
+                <th scope="col">Order ID</th>
+                <th scope="col">Ordered at (UTC)</th>
+              </tr>
+            </thead>
+            <tbody id="sample-rows"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+    <section aria-labelledby="rules-heading">
+      <h2 id="rules-heading">What the rules cover</h2>
+      <ul>
+        <li><strong>Required identifier.</strong> Every order needs an ID.</li>
+        <li><strong>Unique identifier.</strong> Each nonblank ID must appear only once.</li>
+        <li><strong>Freshness.</strong> An order fails if it is older than 48 hours at the fixed reference time of December 1, 2026, 12:00 UTC.</li>
+        <li><strong>Privacy warning.</strong> A customer-email field is outside this sample contract and needs review. The report records affected row numbers and excludes the field value.</li>
+      </ul>
+    </section>
+    <footer>
+      <p>This self-contained demonstration evaluates only its bundled examples. The JSON download contains the current synthetic run summary and findings.</p>
+      <p>Copyright © 2026 Gateway Information Group LLC.</p>
+    </footer>
+  </main>
+</body>
+</html>
