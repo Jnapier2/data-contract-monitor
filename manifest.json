@@ -1,0 +1,16 @@
+{
+  "project": "Data Contract Monitor",
+  "edition": "Interactive Reviewer Edition",
+  "version": "1.0.1",
+  "entrypoint": "index.html",
+  "files_sha256": {
+    "LICENSE": "8891705c303c8842d86c982109be52e7430a8a464ea6998de74b804d24a5f493",
+    "NOTICE": "c25561b3b17b62cb3a26aa211624bf7304b903a24750d4518903780f392c1552",
+    "README.md": "cd5ed08e5209e39672f77b8981aa3c059234845c41075569457ae91a5a810b8f",
+    "app.js": "d31ede1f5e95f827ab0a6ea07689204852a74aed94befd21e45efe82bff16894",
+    "index.html": "64667f1907e09c0efd456f9dd868cf50fbfb7b2c5c0b3048201ed653471663f1",
+    "styles.css": "a9890dc61387b48a0b0042d624a14c0dee99033bc7e407f9ff964899b4633703"
+  },
+  "runtime": "Offline browser",
+  "data": "Fictional examples"
+}
