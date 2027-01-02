@@ -2,7 +2,11 @@
 
 ## Fast path
 
-Download the [0.4.1 offline reviewer ZIP](https://github.com/Jnapier2/data-contract-monitor/releases/download/v0.4.1-reviewer-demo/Data_Contract_Monitor_0.4.1_Reviewer_Demo_docs.1.zip), extract it, and open `index.html`. Compare the passing and failing results on fictional orders. In the failing report, look for key errors, freshness issues, and a separate privacy warning. [Release notes and checksum](https://github.com/Jnapier2/data-contract-monitor/releases/tag/v0.4.1-reviewer-demo)
+Open the [Public Edition 0.4.1 ZIP](https://github.com/Jnapier2/data-contract-monitor/releases/download/public-edition-v0.4.1/Data-Contract-Monitor-Public-Edition-0.4.1.zip) · [Release notes and checksum](https://github.com/Jnapier2/data-contract-monitor/releases/tag/public-edition-v0.4.1)
+
+Extract the files and open `index.html`. Check the sample with duplicate and missing IDs. Compare the row numbers with the order table, correct the sample and run the check again. The updated JSON shows which rules cleared.
+
+For a broader example, filter the [recorded findings](https://github.com/Jnapier2/data-contract-monitor/releases/tag/v0.4.1-reviewer-demo) by severity in the Public Edition. A privacy warning can flag an entire field even when it identifies no individual rows.
 
 ## Historical v0.3.4 evidence
 

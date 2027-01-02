@@ -12,7 +12,11 @@ The project is local-first and includes passing/failing demonstrations that requ
 
 ## Inspect validation evidence
 
-Download the [Data Contract Monitor Interactive Reviewer Edition 1.0.0 ZIP](https://github.com/Jnapier2/data-contract-monitor/releases/download/reviewer-edition-v1.0.0/Data-Contract-Monitor-Interactive-Reviewer-Edition-1.0.0.zip), extract it, and open `index.html` on Windows. Run contract checks on fictional orders, inspect affected rows, and download the findings as JSON. The edition runs offline with bundled examples. [Release notes and checksum](https://github.com/Jnapier2/data-contract-monitor/releases/tag/reviewer-edition-v1.0.0)
+Start with the [Public Edition 0.4.1 ZIP](https://github.com/Jnapier2/data-contract-monitor/releases/download/public-edition-v0.4.1/Data-Contract-Monitor-Public-Edition-0.4.1.zip) · [Release notes and checksum](https://github.com/Jnapier2/data-contract-monitor/releases/tag/public-edition-v0.4.1)
+
+Extract the ZIP and open `index.html` in a browser. Run **Missing and duplicate order IDs** to see which rows could distort a report. Select **Correct sample and recheck**, then download the result to see which rules cleared. The example runs offline with fictional orders and omits raw values from the report.
+
+The same edition includes the recorded November 14, 2026 checks from a wider data contract. Filter those findings by severity or inspect the original reports below.
 
 [Captured 0.4.1 reviewer reports](https://github.com/Jnapier2/data-contract-monitor/releases/tag/v0.4.1-reviewer-demo)
 
